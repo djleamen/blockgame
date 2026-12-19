@@ -285,7 +285,7 @@ public class World {
      */
     private boolean plantTree(int x, int y, int z) {
         int trunkH = 4 + (Math.abs(x * 31 + z) % 2);
-        if (y + trunkH + 1 >= HEIGHT) return false;
+        if (!inBounds(x, y, z) || y + trunkH + 1 >= HEIGHT) return false;
         for (int i = 0; i < trunkH; i++) {
             blocks[x][y + i][z] = BLOCK_TYPE_OAK_LOG;
         }

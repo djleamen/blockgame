@@ -27,7 +27,7 @@ public class Game {
     private static final Logger logger = LoggerFactory.getLogger(Game.class);
 
     /** GLFW window handle. */
-    private long window;
+    private final long window;
 
     /** The voxel world. */
     private final World world = new World();
