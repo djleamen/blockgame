@@ -222,7 +222,7 @@ public final class TextureGenerator {
         int cy = TEXTURE_SIZE / 2;
         for (int y = 0; y < TEXTURE_SIZE; y++) {
             for (int x = 0; x < TEXTURE_SIZE; x++) {
-                double d = Math.sqrt((x - cx) * (x - cx) + (y - cy) * (y - cy));
+                double d = Math.sqrt((double) (x - cx) * (x - cx) + (double) (y - cy) * (y - cy));
                 int ring = (int) (d * 1.8);
                 if ((ring % 3) == 0) {
                     g.setColor(new Color(140, 110, 65));
