@@ -139,9 +139,13 @@ and click a slot to pick up a stack, click again to place, merge or swap it.
 The detailed multi-phase plan — including which existing GitHub issues each
 phase closes — lives in [ROADMAP.md](ROADMAP.md). Highlights:
 
-- **Phase 2** — chunk container, inventory pickup, water/gravel/ores, basic tools
-- **Phase 3** — save/load to `.bgsave` ([#2](https://github.com/djleamen/blockgame/issues/2))
-- **Phase 4** — day/night cycle + lighting ([#5](https://github.com/djleamen/blockgame/issues/5), [#6](https://github.com/djleamen/blockgame/issues/6))
-- **Phase 5** — streaming chunks for infinite worlds ([#3](https://github.com/djleamen/blockgame/issues/3))
-- **Phase 6** — swept-AABB collision and water/lava physics ([#8](https://github.com/djleamen/blockgame/issues/8))
-- **Phase 7** — multiplayer ([#7](https://github.com/djleamen/blockgame/issues/7))
+- **Phase 2** (in progress) — inventory pickup and water/gravel/ores are done; chunked world storage, a taller world and basic tools are next
+- **Phase 3** (done) — save/load to `.bgsave` ([#2](https://github.com/djleamen/blockgame/issues/2))
+- **Phase 4** (in progress) — day/night cycle is done; sun and cave lighting are next ([#5](https://github.com/djleamen/blockgame/issues/5), [#6](https://github.com/djleamen/blockgame/issues/6))
+- **Phase 5** (planned) — streaming chunks for infinite worlds ([#3](https://github.com/djleamen/blockgame/issues/3))
+- **Phase 6** (in progress) — swept-AABB collision is done; water/lava physics are next ([#8](https://github.com/djleamen/blockgame/issues/8))
+- **Phase 7** (planned) — multiplayer ([#7](https://github.com/djleamen/blockgame/issues/7))
+
+## License
+
+[MIT](LICENSE)
